@@ -68,7 +68,7 @@ You can now delete the branch on your machine.
 
 ```bash
 # git branch -D <branchname>
-# git branch -Dr <branchname>
+# git branch -Dr origin/<branchname>
 ```
 
 
