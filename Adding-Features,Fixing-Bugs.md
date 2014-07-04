@@ -33,11 +33,19 @@ for the change to work.
 - Run the Test Suite.
 - Record API changes in CHANGELOG.md.
 
-Once you think your code is ready, you should run the test suite:
+Once you think your code is ready, you should run all the test cases in the `tests` directory:
 
 ```bash
-# python TestRimes.py
-# python examples/MS_example.py -np 10 -ng 10 -c 10 ~/data/WSRT.MS
+# cd tests
+# python test_biro_v1.py
+# python test_...
+```
+
+Also check that the `MS_example.py` script works
+
+```bash
+# cd examples
+# python MS_example.py -np 10 -ng 10 -c 10 ~/data/WSRT.MS
 ```
 
 The above should run without any errors.
