@@ -15,3 +15,7 @@ In setup.py
 In Dockerfile
 
 - Change the download link.
+
+In README.rst
+
+- Change the version.
