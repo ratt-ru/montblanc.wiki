@@ -28,11 +28,10 @@ $ pip install -I -U filename.whl
 
 # Install montblanc in development mode
 
-This means that the montblanc install in the virtual environment points back to the `$HOME/montblanc` source folder rather than hosting a fresh copy. Also install the GPU version of tensorflow. The CPU version can be found at [this](https://www.tensorflow.org/get_started/os_setup) link.
+This means that the montblanc install in the virtual environment points back to the `$HOME/montblanc` source folder rather than hosting a fresh copy. 
 
 ```bash
 (mb) $ python setup.py develop
-(mb) $ pip install -I -U https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow_gpu-0.12.0rc1-cp27-none-linux_x86_64.whl
 ```
 
 # Build the tensorflow RIME ops
