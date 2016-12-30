@@ -9,15 +9,6 @@ If you want to access python packages installed by apt (e.g. meqtrees or pyqt4),
 (mb) $ pip install -U pip setuptools wheel
 ```
 
-# Install TensorFlow in the venv
-
-Download a (CPU or GPU) ``.whl`` from https://www.tensorflow.org/get_started/os_setup and install it with
-
-```
-$ pip install -I -U filename.whl
-```
-
-
 # Checkout out the rime-tf branch
 
 ```bash
@@ -25,23 +16,16 @@ $ pip install -I -U filename.whl
 (mb) $ cd $HOME/montblanc
 (mb) $ git checkout rime-tf
 ```
+# Install Montblanc within the virtual environment
 
-# Install montblanc in development mode
+```bash
+(mb) $ pip install .
+```
+
+# Install Montblanc in development mode
 
 This means that the montblanc install in the virtual environment points back to the `$HOME/montblanc` source folder rather than hosting a fresh copy. 
 
 ```bash
-(mb) $ python setup.py develop
+(mb) $ pip install -e .
 ```
-
-# Build the tensorflow RIME ops
-
-Try testing one
-
-```bash
-(mb) $ cd $HOME/montblanc/montblanc/impl/rime/tensorflow/rime_ops
-(mb) $ make clean && make -j 8
-(mb) $ python test_sum_coherencies.py
-```
-
-The above test will fail if the GPU version is not installed
